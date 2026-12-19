@@ -1,7 +1,7 @@
 # Shimmer
 Shimmer is an easy way to add a shimmering effect to any view in your app. It's useful as an unobtrusive loading indicator.
 
-Shimmer was originally developed to show loading status in [Paper](http://facebook.com/paper).
+Shimmer was originally developed to show loading status in [Paper](https://about.fb.com/news/2014/01/introducing-paper-stories-from-facebook-2/).
 
 ![Shimmer](https://github.com/facebook/Shimmer/blob/master/shimmer.gif?raw=true)
 
